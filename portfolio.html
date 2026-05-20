@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfolio | Nine On Nexus Media</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://font.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180-180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="manifest" href="/site.webmanifest">
+  </head>
+  <body>
+
+    <header class="navbar" id="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-nine">Nine</span><span class="logo-on">on</span><span class="logo-nexus">Nexus</span>
+          <span class="logo-sub">MEDIA</span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="portfolio.html" class="active">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="hero-eyebrow">Visual Narratives</p>
+        <h1>Our <em>Portfolio</em></h1>
+      </div>
+      <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="portfolio-page">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="corporate">Corporate</button>
+        <button class="filter-btn" data-filter="portrait">Portraits</button>
+        <button class="filter-btn" data-filter="editorial">Editorial</button>
+      </div>
+
+      <div class="portfolio-masonry">
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/NineOnNexus- SAEECxeKasiLabxTEDA Pre-Launch Brunch networking session.png?auto=compress&cs=tinysrgb&w=800" alt="Corporate"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/Heavy Chef Entrepreneur Cohort.png?auto=compress&cs=tinysrgb&w=800" alt="Portrait"/>
+          <div class="pm-overlay"><span>Portraits</span></div>
+        </div>
+        <div class="pm-item tall" data-cat="editorial">
+          <img src="/Assets/NineOnNexus-Sulu2.jpg" alt="Editorial"/>
+          <div class="pm-overlay"><span>Editorial</span></div>
+        </div>
+        <div class="pm-item" data-cat="portrait">
+          <img src="/Assets/NineOnNexus-Event.jpg" alt="Portrait"/>
+          <div class="pm-overlay"><span>Portrait</span></div>
+        </div>
+        <div class="pm-item" data-cat="editorial">
+          <img src="/Assets/NineonNexus-Sulu1.jpg?auto=compress&cs=tinysrgb&w=800" alt="Editorial Shoot"/>
+          <div class="pm-overlay"><span>Editorial</span></div>
+        </div>
+        <div class="pm-item tall" data-cat="portrait">
+          <img src="/Assets/NineOnNexus-Jan2.jpg" alt="Portrait Session"/>
+          <div class="pm-overlay"><span>Portraits</span></div>
+        </div>
+        
+        <!-- Add after existing items -->
+        <div class="pm-item tall" data-cat="portrait">
+          <img src="/Assets/NineOnNexus-Theatre.jpg" alt="Ngale Kwendlu Theatre Event"/>
+          <div class="pm-overlay"><span>Portrait</span></div>
+        </div>
+        <div class="pm-item" data-cat="portrait">
+          <img src="/Assets/NineOnNexus-Jan-1.jpg" alt="Portrait Session"/>
+          <div class="pm-overlay"><span>Portraits</span></div>
+        </div>
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/Entrepreneur shares experience.png" alt="Corporate"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/NineOnNexus- SAEECxEkasiLab MabopanexTEDA_Pre-Launch_Brunch.jpg" alt="Editorial Landscape"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+        <div class="pm-item tall" data-cat="corporate">
+          <img src="/Assets/NineOnNexus-Michael_Jackson_Fever.png" alt="Corporate Meeting"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/NineOnNexus- SAEECxEkasiLabMabopaneXTEDA_Stakeholders.png?auto=compress&cs=tinysrgb&w=800" alt="Corporate"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+        <div class="pm-item" data-cat="corporate">
+          <img src="/Assets/Heavy laughs.png" alt="Corporate"/>
+          <div class="pm-overlay"><span>Corporate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Ready to tell your story?</h2>
+      <p>Let's create something extraordinary together.</p>
+      <a href="contact.html" class="btn-primary">Book a Consultation</a>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <a href="index.html" class="logo">
+            <span class="logo-nine">Nine</span><span class="logo-on">on</span><span class="logo-nexus">Nexus</span>
+            <span class="logo-sub">MEDIA</span>
+          </a>
+          <p class="footer-tagline">Crafting excellence through the lens in Pretoria.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>nineonnexusmedia@gmail.com</p>
+          <p>+27 81-404-5420</p>
+          <p>Pretoria, Gauteng Province (GP)<br>South Africa</p>
+          <div class="footer-socials">
+            <!-- <a href="http://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a> -->
+            <a href="https://www.instagram.com/nine_onnexus_?igsh=MWpzd3h6YzBjYndqNw==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Nine on Nexus Media. All visual narratives protected.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
