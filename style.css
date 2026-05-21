@@ -486,6 +486,12 @@ a  { text-decoration: none; color: inherit; }
   color: var(--navy);
 }
 
+.secondary-btn:hover {
+  background: var(--accent);
+  color: var(--off-white);
+  border-color: var(--accent);
+}
+
 .trust-section,
 .services-section,
 .offer-stack,
